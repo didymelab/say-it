@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Say it, l’essai en 10 mots</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e9edfb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Say it">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="icon" href="icone.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="accueil" class="ecran">
+  <div class="onde" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <h1>Tu connais les mots.<br>Il reste à les dire.</h1>
+  <p>Dix mots anglais, avec l’accent britannique. Écoute, répète, et vois quel son retravailler.</p>
+  <div class="bas">
+    <button id="commencer" class="grand">Commencer</button>
+    <div id="chargement" hidden>
+      <div class="barre"><span id="avance"></span></div>
+      <p id="etat" role="status">Téléchargement…</p>
+    </div>
+    <p class="petit" id="info">La première fois, l’application télécharge environ 130 Mo&nbsp;: reste en Wi-Fi. Ta voix ne quitte pas ce téléphone.</p>
+  </div>
+</main>
+
+<main id="exercice" class="ecran" hidden>
+  <div class="suivi" id="suivi" role="img"></div>
+  <div class="centre">
+    <h1 id="mot" lang="en"></h1>
+    <p id="sens"></p>
+    <div class="modele">
+      <button id="ecouter">Écouter</button>
+      <button id="lent">Lentement</button>
+    </div>
+  </div>
+  <section id="retour" aria-live="polite">
+    <h2 id="verdict"></h2>
+    <p id="aide"></p>
+    <p id="nuance" class="petit"></p>
+    <button id="mavoix" class="lien" hidden>Réécouter ma voix</button>
+  </section>
+  <div class="bas">
+    <button id="parler" class="grand"><span id="parler-texte">Je répète</span><span id="niveau" aria-hidden="true"></span></button>
+    <button id="suivant" class="lien">Passer ce mot</button>
+  </div>
+</main>
+
+<main id="bilan" class="ecran" hidden>
+  <h1 id="bilan-titre"></h1>
+  <ul id="bilan-liste"></ul>
+  <p class="petit" id="mesures"></p>
+  <div class="bas"><button id="refaire" class="grand">Recommencer</button></div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
